@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: student-planner
+    env: node
+    buildCommand: npm install && npm run build
+    startCommand: node server.js
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false # User will input their key in Render Dashboard
+      - key: PORT
+        value: 3001
